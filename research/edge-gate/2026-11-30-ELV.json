@@ -1,0 +1,86 @@
+{
+  "ticker": "ELV",
+  "verdict": "FAIL",
+  "autoLaneAllowed": false,
+  "failures": [
+    "market regime risk_off: SPY 20-day volatility 32% above 30%",
+    "did not beat holding SPY over the same windows (-1.92%)",
+    "edge not present in both halves of the history (early +2.17%, recent -0.37%)"
+  ],
+  "regime": {
+    "state": "risk_off",
+    "asOf": "2026-11-27",
+    "spyClose": 728.32,
+    "sma50": 757.2,
+    "sma200": 733.34,
+    "vol20": 0.3162,
+    "reason": "SPY 20-day volatility 32% above 30%"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1254,
+    "from": "2021-11-30",
+    "to": "2026-11-27"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.4336,
+    "expectancy": 0.0089,
+    "medianReturn": -0.081,
+    "worst": -0.2282,
+    "profitFactor": 1.18,
+    "excessVsSpy": -0.0192,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 30,
+      "target_gap": 4,
+      "stop": 51,
+      "stop_gap": 12,
+      "horizon": 16
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.5,
+    "expectancy": 0.0217,
+    "medianReturn": -0.038,
+    "worst": -0.0831,
+    "profitFactor": 1.535,
+    "excessVsSpy": -0.0067,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 15,
+      "target_gap": 1,
+      "stop": 25,
+      "stop_gap": 3,
+      "horizon": 12
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.3684,
+    "expectancy": -0.0037,
+    "medianReturn": -0.081,
+    "worst": -0.2282,
+    "profitFactor": 0.936,
+    "excessVsSpy": -0.0315,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 15,
+      "target_gap": 3,
+      "stop": 26,
+      "stop_gap": 9,
+      "horizon": 4
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
