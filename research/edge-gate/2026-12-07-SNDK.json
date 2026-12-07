@@ -1,0 +1,82 @@
+{
+  "ticker": "SNDK",
+  "verdict": "PASS",
+  "autoLaneAllowed": false,
+  "failures": [],
+  "regime": {
+    "state": "caution",
+    "asOf": "2026-12-04",
+    "spyClose": 728.08,
+    "sma50": 753.89,
+    "sma200": 734.65,
+    "vol20": 0.2695,
+    "reason": "SPY below its 200-day average; SPY 20-day volatility 27% above 22%"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 450,
+    "from": "2025-02-21",
+    "to": "2026-12-04"
+  },
+  "backtest": {
+    "n": 33,
+    "winRate": 0.6061,
+    "expectancy": 0.0658,
+    "medianReturn": 0.159,
+    "worst": -0.0837,
+    "profitFactor": 3.058,
+    "excessVsSpy": 0.0547,
+    "benchmarkedTrades": 33,
+    "exits": {
+      "target": 17,
+      "target_gap": 3,
+      "stop": 12,
+      "stop_gap": 1,
+      "horizon": 0
+    }
+  },
+  "earlyHalf": {
+    "n": 16,
+    "winRate": 0.625,
+    "expectancy": 0.0708,
+    "medianReturn": 0.159,
+    "worst": -0.081,
+    "profitFactor": 3.331,
+    "excessVsSpy": 0.0581,
+    "benchmarkedTrades": 16,
+    "exits": {
+      "target": 8,
+      "target_gap": 2,
+      "stop": 6,
+      "stop_gap": 0,
+      "horizon": 0
+    }
+  },
+  "recentHalf": {
+    "n": 17,
+    "winRate": 0.5882,
+    "expectancy": 0.0611,
+    "medianReturn": 0.159,
+    "worst": -0.0837,
+    "profitFactor": 2.824,
+    "excessVsSpy": 0.0514,
+    "benchmarkedTrades": 17,
+    "exits": {
+      "target": 9,
+      "target_gap": 1,
+      "stop": 6,
+      "stop_gap": 1,
+      "horizon": 0
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
