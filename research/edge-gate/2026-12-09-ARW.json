@@ -1,0 +1,86 @@
+{
+  "ticker": "ARW",
+  "verdict": "FAIL",
+  "autoLaneAllowed": false,
+  "failures": [
+    "exit plan lost money on average (-0.15% per trade)",
+    "did not beat holding SPY over the same windows (-2.68%)",
+    "edge not present in both halves of the history (early +1.29%, recent -1.56%)"
+  ],
+  "regime": {
+    "state": "caution",
+    "asOf": "2026-12-08",
+    "spyClose": 724.36,
+    "sma50": 752.06,
+    "sma200": 735.02,
+    "vol20": 0.2572,
+    "reason": "SPY below its 200-day average; SPY 20-day volatility 26% above 22%"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1254,
+    "from": "2021-12-09",
+    "to": "2026-12-08"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.3451,
+    "expectancy": -0.0015,
+    "medianReturn": -0.081,
+    "worst": -0.1198,
+    "profitFactor": 0.972,
+    "excessVsSpy": -0.0268,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 24,
+      "target_gap": 8,
+      "stop": 58,
+      "stop_gap": 15,
+      "horizon": 8
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.3929,
+    "expectancy": 0.0129,
+    "medianReturn": -0.081,
+    "worst": -0.0944,
+    "profitFactor": 1.259,
+    "excessVsSpy": -0.0077,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 12,
+      "target_gap": 7,
+      "stop": 30,
+      "stop_gap": 4,
+      "horizon": 3
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.2982,
+    "expectancy": -0.0156,
+    "medianReturn": -0.081,
+    "worst": -0.1198,
+    "profitFactor": 0.734,
+    "excessVsSpy": -0.0456,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 12,
+      "target_gap": 1,
+      "stop": 28,
+      "stop_gap": 11,
+      "horizon": 5
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
