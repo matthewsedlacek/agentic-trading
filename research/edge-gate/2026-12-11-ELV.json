@@ -1,0 +1,85 @@
+{
+  "ticker": "ELV",
+  "verdict": "FAIL",
+  "autoLaneAllowed": false,
+  "failures": [
+    "did not beat holding SPY over the same windows (-2.13%)",
+    "edge not present in both halves of the history (early +1.39%, recent -0.62%)"
+  ],
+  "regime": {
+    "state": "caution",
+    "asOf": "2026-12-10",
+    "spyClose": 703.5,
+    "sma50": 750.09,
+    "sma200": 735.26,
+    "vol20": 0.2686,
+    "reason": "SPY below its 200-day average; SPY 20-day volatility 27% above 22%"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1254,
+    "from": "2021-12-13",
+    "to": "2026-12-10"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.4248,
+    "expectancy": 0.0037,
+    "medianReturn": -0.081,
+    "worst": -0.2237,
+    "profitFactor": 1.076,
+    "excessVsSpy": -0.0213,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 27,
+      "target_gap": 3,
+      "stop": 49,
+      "stop_gap": 13,
+      "horizon": 21
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.5,
+    "expectancy": 0.0139,
+    "medianReturn": -0.0211,
+    "worst": -0.09,
+    "profitFactor": 1.346,
+    "excessVsSpy": -0.0142,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 13,
+      "target_gap": 0,
+      "stop": 24,
+      "stop_gap": 3,
+      "horizon": 16
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.3509,
+    "expectancy": -0.0062,
+    "medianReturn": -0.081,
+    "worst": -0.2237,
+    "profitFactor": 0.894,
+    "excessVsSpy": -0.0283,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 14,
+      "target_gap": 3,
+      "stop": 25,
+      "stop_gap": 10,
+      "horizon": 5
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
