@@ -1,0 +1,82 @@
+{
+  "ticker": "AXP",
+  "verdict": "PASS",
+  "autoLaneAllowed": false,
+  "failures": [],
+  "regime": {
+    "state": "caution",
+    "asOf": "2026-12-10",
+    "spyClose": 703.5,
+    "sma50": 750.09,
+    "sma200": 735.26,
+    "vol20": 0.2686,
+    "reason": "SPY below its 200-day average; SPY 20-day volatility 27% above 22%"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1254,
+    "from": "2021-12-13",
+    "to": "2026-12-10"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.4956,
+    "expectancy": 0.0365,
+    "medianReturn": -0.081,
+    "worst": -0.1037,
+    "profitFactor": 1.878,
+    "excessVsSpy": 0.0179,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 48,
+      "target_gap": 7,
+      "stop": 48,
+      "stop_gap": 9,
+      "horizon": 1
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.4464,
+    "expectancy": 0.0258,
+    "medianReturn": -0.081,
+    "worst": -0.1037,
+    "profitFactor": 1.562,
+    "excessVsSpy": 0.0229,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 20,
+      "target_gap": 5,
+      "stop": 24,
+      "stop_gap": 7,
+      "horizon": 0
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.5439,
+    "expectancy": 0.047,
+    "medianReturn": 0.159,
+    "worst": -0.0943,
+    "profitFactor": 2.26,
+    "excessVsSpy": 0.013,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 28,
+      "target_gap": 2,
+      "stop": 24,
+      "stop_gap": 2,
+      "horizon": 1
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
