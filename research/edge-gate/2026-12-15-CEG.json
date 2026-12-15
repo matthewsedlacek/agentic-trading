@@ -1,0 +1,84 @@
+{
+  "ticker": "CEG",
+  "verdict": "FAIL",
+  "autoLaneAllowed": false,
+  "failures": [
+    "edge not present in both halves of the history (early +6.30%, recent -0.57%)"
+  ],
+  "regime": {
+    "state": "caution",
+    "asOf": "2026-12-14",
+    "spyClose": 697.43,
+    "sma50": 747.47,
+    "sma200": 735.39,
+    "vol20": 0.2708,
+    "reason": "SPY below its 200-day average; SPY 20-day volatility 27% above 22%"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1221,
+    "from": "2022-02-02",
+    "to": "2026-12-14"
+  },
+  "backtest": {
+    "n": 110,
+    "winRate": 0.4636,
+    "expectancy": 0.0286,
+    "medianReturn": -0.081,
+    "worst": -0.1437,
+    "profitFactor": 1.628,
+    "excessVsSpy": 0.0132,
+    "benchmarkedTrades": 110,
+    "exits": {
+      "target": 48,
+      "target_gap": 3,
+      "stop": 48,
+      "stop_gap": 11,
+      "horizon": 0
+    }
+  },
+  "earlyHalf": {
+    "n": 55,
+    "winRate": 0.6,
+    "expectancy": 0.063,
+    "medianReturn": 0.159,
+    "worst": -0.0822,
+    "profitFactor": 2.942,
+    "excessVsSpy": 0.0456,
+    "benchmarkedTrades": 55,
+    "exits": {
+      "target": 33,
+      "target_gap": 0,
+      "stop": 21,
+      "stop_gap": 1,
+      "horizon": 0
+    }
+  },
+  "recentHalf": {
+    "n": 55,
+    "winRate": 0.3273,
+    "expectancy": -0.0057,
+    "medianReturn": -0.081,
+    "worst": -0.1437,
+    "profitFactor": 0.902,
+    "excessVsSpy": -0.0193,
+    "benchmarkedTrades": 55,
+    "exits": {
+      "target": 15,
+      "target_gap": 3,
+      "stop": 27,
+      "stop_gap": 10,
+      "horizon": 0
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
