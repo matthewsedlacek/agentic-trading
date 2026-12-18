@@ -1,0 +1,86 @@
+{
+  "ticker": "ADBE",
+  "verdict": "FAIL",
+  "autoLaneAllowed": false,
+  "failures": [
+    "exit plan lost money on average (-2.39% per trade)",
+    "did not beat holding SPY over the same windows (-3.62%)",
+    "edge not present in both halves of the history (early +2.36%, recent -7.05%)"
+  ],
+  "regime": {
+    "state": "caution",
+    "asOf": "2026-12-17",
+    "spyClose": 719.14,
+    "sma50": 742.93,
+    "sma200": 735.65,
+    "vol20": 0.2964,
+    "reason": "SPY below its 200-day average; SPY 20-day volatility 30% above 22%"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1255,
+    "from": "2021-12-17",
+    "to": "2026-12-17"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.2478,
+    "expectancy": -0.0239,
+    "medianReturn": -0.081,
+    "worst": -0.15,
+    "profitFactor": 0.625,
+    "excessVsSpy": -0.0362,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 21,
+      "target_gap": 7,
+      "stop": 67,
+      "stop_gap": 18,
+      "horizon": 0
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.4464,
+    "expectancy": 0.0236,
+    "medianReturn": -0.081,
+    "worst": -0.15,
+    "profitFactor": 1.495,
+    "excessVsSpy": 0.0092,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 20,
+      "target_gap": 5,
+      "stop": 22,
+      "stop_gap": 9,
+      "horizon": 0
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.0526,
+    "expectancy": -0.0705,
+    "medianReturn": -0.081,
+    "worst": -0.1299,
+    "profitFactor": 0.113,
+    "excessVsSpy": -0.0808,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 1,
+      "target_gap": 2,
+      "stop": 45,
+      "stop_gap": 9,
+      "horizon": 0
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
