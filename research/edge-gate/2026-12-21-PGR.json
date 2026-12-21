@@ -1,0 +1,82 @@
+{
+  "ticker": "PGR",
+  "verdict": "PASS",
+  "autoLaneAllowed": false,
+  "failures": [],
+  "regime": {
+    "state": "caution",
+    "asOf": "2026-12-18",
+    "spyClose": 727.39,
+    "sma50": 742.0,
+    "sma200": 735.88,
+    "vol20": 0.2907,
+    "reason": "SPY below its 200-day average; SPY 20-day volatility 29% above 22%"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1255,
+    "from": "2021-12-20",
+    "to": "2026-12-18"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.5398,
+    "expectancy": 0.0435,
+    "medianReturn": 0.0657,
+    "worst": -0.0962,
+    "profitFactor": 2.153,
+    "excessVsSpy": 0.0196,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 41,
+      "target_gap": 14,
+      "stop": 41,
+      "stop_gap": 10,
+      "horizon": 7
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.6429,
+    "expectancy": 0.0632,
+    "medianReturn": 0.159,
+    "worst": -0.0962,
+    "profitFactor": 3.163,
+    "excessVsSpy": 0.0501,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 21,
+      "target_gap": 9,
+      "stop": 18,
+      "stop_gap": 2,
+      "horizon": 6
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.4386,
+    "expectancy": 0.0241,
+    "medianReturn": -0.081,
+    "worst": -0.0945,
+    "profitFactor": 1.523,
+    "excessVsSpy": -0.0105,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 20,
+      "target_gap": 5,
+      "stop": 23,
+      "stop_gap": 8,
+      "horizon": 1
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
