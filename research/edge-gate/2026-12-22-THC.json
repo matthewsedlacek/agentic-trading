@@ -1,0 +1,82 @@
+{
+  "ticker": "THC",
+  "verdict": "PASS",
+  "autoLaneAllowed": false,
+  "failures": [],
+  "regime": {
+    "state": "caution",
+    "asOf": "2026-12-21",
+    "spyClose": 731.48,
+    "sma50": 741.06,
+    "sma200": 736.18,
+    "vol20": 0.2561,
+    "reason": "SPY below its 200-day average; SPY 20-day volatility 26% above 22%"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1256,
+    "from": "2021-12-20",
+    "to": "2026-12-21"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.3982,
+    "expectancy": 0.0115,
+    "medianReturn": -0.081,
+    "worst": -0.258,
+    "profitFactor": 1.217,
+    "excessVsSpy": 0.0077,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 39,
+      "target_gap": 6,
+      "stop": 60,
+      "stop_gap": 8,
+      "horizon": 0
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.4107,
+    "expectancy": 0.0139,
+    "medianReturn": -0.081,
+    "worst": -0.258,
+    "profitFactor": 1.258,
+    "excessVsSpy": 0.0127,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 18,
+      "target_gap": 5,
+      "stop": 29,
+      "stop_gap": 4,
+      "horizon": 0
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.386,
+    "expectancy": 0.0092,
+    "medianReturn": -0.081,
+    "worst": -0.1422,
+    "profitFactor": 1.176,
+    "excessVsSpy": 0.0028,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 21,
+      "target_gap": 1,
+      "stop": 31,
+      "stop_gap": 4,
+      "horizon": 0
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
