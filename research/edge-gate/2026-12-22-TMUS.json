@@ -1,0 +1,84 @@
+{
+  "ticker": "TMUS",
+  "verdict": "FAIL",
+  "autoLaneAllowed": false,
+  "failures": [
+    "did not beat holding SPY over the same windows (-0.12%)"
+  ],
+  "regime": {
+    "state": "caution",
+    "asOf": "2026-12-21",
+    "spyClose": 731.48,
+    "sma50": 741.06,
+    "sma200": 736.18,
+    "vol20": 0.2561,
+    "reason": "SPY below its 200-day average; SPY 20-day volatility 26% above 22%"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1254,
+    "from": "2021-12-22",
+    "to": "2026-12-21"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.4779,
+    "expectancy": 0.0274,
+    "medianReturn": -0.081,
+    "worst": -0.1125,
+    "profitFactor": 1.626,
+    "excessVsSpy": -0.0012,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 37,
+      "target_gap": 9,
+      "stop": 48,
+      "stop_gap": 11,
+      "horizon": 8
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.5714,
+    "expectancy": 0.0435,
+    "medianReturn": 0.0866,
+    "worst": -0.1125,
+    "profitFactor": 2.172,
+    "excessVsSpy": 0.0134,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 19,
+      "target_gap": 5,
+      "stop": 17,
+      "stop_gap": 7,
+      "horizon": 8
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.386,
+    "expectancy": 0.0115,
+    "medianReturn": -0.081,
+    "worst": -0.0955,
+    "profitFactor": 1.228,
+    "excessVsSpy": -0.0155,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 18,
+      "target_gap": 4,
+      "stop": 31,
+      "stop_gap": 4,
+      "horizon": 0
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
