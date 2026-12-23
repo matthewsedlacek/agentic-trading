@@ -1,0 +1,85 @@
+{
+  "ticker": "HLN",
+  "verdict": "FAIL",
+  "autoLaneAllowed": false,
+  "failures": [
+    "did not beat holding SPY over the same windows (-2.05%)",
+    "edge not present in both halves of the history (early +6.03%, recent -1.31%)"
+  ],
+  "regime": {
+    "state": "caution",
+    "asOf": "2026-12-22",
+    "spyClose": 728.7,
+    "sma50": 740.07,
+    "sma200": 736.43,
+    "vol20": 0.203,
+    "reason": "SPY below its 200-day average"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1114,
+    "from": "2022-07-18",
+    "to": "2026-12-22"
+  },
+  "backtest": {
+    "n": 99,
+    "winRate": 0.5051,
+    "expectancy": 0.0232,
+    "medianReturn": 0.0146,
+    "worst": -0.1073,
+    "profitFactor": 1.587,
+    "excessVsSpy": -0.0205,
+    "benchmarkedTrades": 99,
+    "exits": {
+      "target": 25,
+      "target_gap": 10,
+      "stop": 32,
+      "stop_gap": 14,
+      "horizon": 18
+    }
+  },
+  "earlyHalf": {
+    "n": 49,
+    "winRate": 0.7143,
+    "expectancy": 0.0603,
+    "medianReturn": 0.0501,
+    "worst": -0.0939,
+    "profitFactor": 4.051,
+    "excessVsSpy": -0.0076,
+    "benchmarkedTrades": 49,
+    "exits": {
+      "target": 17,
+      "target_gap": 4,
+      "stop": 10,
+      "stop_gap": 1,
+      "horizon": 17
+    }
+  },
+  "recentHalf": {
+    "n": 50,
+    "winRate": 0.3,
+    "expectancy": -0.0131,
+    "medianReturn": -0.081,
+    "worst": -0.1073,
+    "profitFactor": 0.777,
+    "excessVsSpy": -0.0332,
+    "benchmarkedTrades": 50,
+    "exits": {
+      "target": 8,
+      "target_gap": 6,
+      "stop": 22,
+      "stop_gap": 13,
+      "horizon": 1
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
