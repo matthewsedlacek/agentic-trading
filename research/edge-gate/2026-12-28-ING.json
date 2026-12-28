@@ -1,0 +1,82 @@
+{
+  "ticker": "ING",
+  "verdict": "PASS",
+  "autoLaneAllowed": true,
+  "failures": [],
+  "regime": {
+    "state": "risk_on",
+    "asOf": "2026-12-24",
+    "spyClose": 740.23,
+    "sma50": 738.61,
+    "sma200": 737.04,
+    "vol20": 0.2043,
+    "reason": "SPY above its 200-day average with normal volatility"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1255,
+    "from": "2021-12-27",
+    "to": "2026-12-24"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.4956,
+    "expectancy": 0.0338,
+    "medianReturn": -0.0069,
+    "worst": -0.1482,
+    "profitFactor": 1.753,
+    "excessVsSpy": 0.017,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 31,
+      "target_gap": 22,
+      "stop": 20,
+      "stop_gap": 35,
+      "horizon": 5
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.375,
+    "expectancy": 0.0003,
+    "medianReturn": -0.081,
+    "worst": -0.1482,
+    "profitFactor": 1.005,
+    "excessVsSpy": -0.004,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 12,
+      "target_gap": 7,
+      "stop": 12,
+      "stop_gap": 23,
+      "horizon": 2
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.614,
+    "expectancy": 0.0667,
+    "medianReturn": 0.159,
+    "worst": -0.113,
+    "profitFactor": 3.051,
+    "excessVsSpy": 0.0376,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 19,
+      "target_gap": 15,
+      "stop": 8,
+      "stop_gap": 12,
+      "horizon": 3
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
