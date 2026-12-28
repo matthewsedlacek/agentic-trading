@@ -1,0 +1,82 @@
+{
+  "ticker": "ITUB",
+  "verdict": "PASS",
+  "autoLaneAllowed": true,
+  "failures": [],
+  "regime": {
+    "state": "risk_on",
+    "asOf": "2026-12-24",
+    "spyClose": 740.23,
+    "sma50": 738.61,
+    "sma200": 737.04,
+    "vol20": 0.2043,
+    "reason": "SPY above its 200-day average with normal volatility"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1254,
+    "from": "2021-12-28",
+    "to": "2026-12-24"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.4513,
+    "expectancy": 0.0251,
+    "medianReturn": -0.081,
+    "worst": -0.123,
+    "profitFactor": 1.545,
+    "excessVsSpy": 0.0056,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 46,
+      "target_gap": 4,
+      "stop": 47,
+      "stop_gap": 15,
+      "horizon": 1
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.4464,
+    "expectancy": 0.0256,
+    "medianReturn": -0.081,
+    "worst": -0.09,
+    "profitFactor": 1.566,
+    "excessVsSpy": 0.0137,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 25,
+      "target_gap": 0,
+      "stop": 24,
+      "stop_gap": 7,
+      "horizon": 0
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.4561,
+    "expectancy": 0.0245,
+    "medianReturn": -0.081,
+    "worst": -0.123,
+    "profitFactor": 1.525,
+    "excessVsSpy": -0.0024,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 21,
+      "target_gap": 4,
+      "stop": 23,
+      "stop_gap": 8,
+      "horizon": 1
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
