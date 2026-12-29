@@ -1,0 +1,82 @@
+{
+  "ticker": "SMFG",
+  "verdict": "PASS",
+  "autoLaneAllowed": true,
+  "failures": [],
+  "regime": {
+    "state": "risk_on",
+    "asOf": "2026-12-28",
+    "spyClose": 738.58,
+    "sma50": 737.95,
+    "sma200": 737.4,
+    "vol20": 0.1977,
+    "reason": "SPY above its 200-day average with normal volatility"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1254,
+    "from": "2021-12-29",
+    "to": "2026-12-28"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.5664,
+    "expectancy": 0.0528,
+    "medianReturn": 0.159,
+    "worst": -0.1802,
+    "profitFactor": 2.346,
+    "excessVsSpy": 0.0413,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 30,
+      "target_gap": 31,
+      "stop": 34,
+      "stop_gap": 15,
+      "horizon": 3
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.5,
+    "expectancy": 0.0383,
+    "medianReturn": -0.0085,
+    "worst": -0.0934,
+    "profitFactor": 1.939,
+    "excessVsSpy": 0.0316,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 13,
+      "target_gap": 12,
+      "stop": 25,
+      "stop_gap": 3,
+      "horizon": 3
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.6316,
+    "expectancy": 0.067,
+    "medianReturn": 0.159,
+    "worst": -0.1802,
+    "profitFactor": 2.777,
+    "excessVsSpy": 0.0509,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 17,
+      "target_gap": 19,
+      "stop": 9,
+      "stop_gap": 12,
+      "horizon": 0
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}

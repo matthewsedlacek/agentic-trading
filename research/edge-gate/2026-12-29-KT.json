@@ -1,0 +1,82 @@
+{
+  "ticker": "KT",
+  "verdict": "PASS",
+  "autoLaneAllowed": true,
+  "failures": [],
+  "regime": {
+    "state": "risk_on",
+    "asOf": "2026-12-28",
+    "spyClose": 738.58,
+    "sma50": 737.95,
+    "sma200": 737.4,
+    "vol20": 0.1977,
+    "reason": "SPY above its 200-day average with normal volatility"
+  },
+  "plan": {
+    "stopPct": 0.08,
+    "targetPct": 0.16,
+    "horizonDays": 126,
+    "entryStep": 10,
+    "costBps": 10
+  },
+  "history": {
+    "bars": 1254,
+    "from": "2021-12-29",
+    "to": "2026-12-28"
+  },
+  "backtest": {
+    "n": 113,
+    "winRate": 0.5575,
+    "expectancy": 0.0455,
+    "medianReturn": 0.0876,
+    "worst": -0.1162,
+    "profitFactor": 2.235,
+    "excessVsSpy": 0.0151,
+    "benchmarkedTrades": 113,
+    "exits": {
+      "target": 40,
+      "target_gap": 13,
+      "stop": 40,
+      "stop_gap": 10,
+      "horizon": 10
+    }
+  },
+  "earlyHalf": {
+    "n": 56,
+    "winRate": 0.5357,
+    "expectancy": 0.0325,
+    "medianReturn": 0.0443,
+    "worst": -0.1162,
+    "profitFactor": 1.823,
+    "excessVsSpy": 0.0088,
+    "benchmarkedTrades": 56,
+    "exits": {
+      "target": 11,
+      "target_gap": 9,
+      "stop": 17,
+      "stop_gap": 9,
+      "horizon": 10
+    }
+  },
+  "recentHalf": {
+    "n": 57,
+    "winRate": 0.5789,
+    "expectancy": 0.0583,
+    "medianReturn": 0.159,
+    "worst": -0.0898,
+    "profitFactor": 2.701,
+    "excessVsSpy": 0.0213,
+    "benchmarkedTrades": 57,
+    "exits": {
+      "target": 29,
+      "target_gap": 4,
+      "stop": 23,
+      "stop_gap": 1,
+      "horizon": 0
+    }
+  },
+  "caveats": [
+    "Backtest replays the exit plan on past prices; it does not test the written thesis.",
+    "Split-adjusted closes, no dividends; fills assumed at stop/target or the open on a gap."
+  ]
+}
